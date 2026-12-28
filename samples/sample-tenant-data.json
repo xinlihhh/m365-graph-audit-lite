@@ -1,0 +1,88 @@
+{
+  "asOf": "2026-07-01T00:00:00Z",
+  "users": [
+    {
+      "id": "alex",
+      "userPrincipalName": "alex@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "assignedLicenses": [
+        {
+          "skuId": "plan-1"
+        }
+      ],
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-06-20T00:00:00Z"
+      }
+    },
+    {
+      "id": "blair",
+      "userPrincipalName": "blair@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "assignedLicenses": [
+        {
+          "skuId": "plan-1"
+        },
+        {
+          "skuId": "plan-2"
+        }
+      ],
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-04-02T00:00:00Z"
+      }
+    },
+    {
+      "id": "casey",
+      "userPrincipalName": "casey@example.invalid",
+      "userType": "Member",
+      "accountEnabled": false,
+      "assignedLicenses": [],
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2025-12-01T00:00:00Z"
+      }
+    },
+    {
+      "id": "devon",
+      "userPrincipalName": "devon@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "assignedLicenses": [
+        {
+          "skuId": "plan-1"
+        }
+      ],
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": null
+      }
+    },
+    {
+      "id": "ellis",
+      "userPrincipalName": "ellis@example.invalid",
+      "userType": "Member",
+      "accountEnabled": true,
+      "assignedLicenses": [
+        {
+          "skuId": "plan-1"
+        }
+      ],
+      "signInActivity": {
+        "lastSuccessfulSignInDateTime": "2026-06-30T00:00:00Z"
+      }
+    }
+  ],
+  "registrations": [
+    {
+      "id": "alex",
+      "isMfaRegistered": false
+    },
+    {
+      "id": "blair",
+      "isMfaRegistered": true
+    },
+    {
+      "id": "ellis",
+      "isMfaRegistered": true
+    }
+  ]
+}

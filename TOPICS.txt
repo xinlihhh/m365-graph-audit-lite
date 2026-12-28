@@ -1,0 +1,12 @@
+microsoft-365
+m365
+microsoft-graph
+microsoft-graph-powershell
+powershell
+entra-id
+mfa
+identity-security
+license-management
+inactive-users
+tenant-audit
+msp

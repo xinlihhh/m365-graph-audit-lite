@@ -1,0 +1,9 @@
+.env*
+*.pem
+*.key
+*.pfx
+*.log
+*.csv
+.DS_Store
+*.json
+!samples/sample-tenant-data.json
